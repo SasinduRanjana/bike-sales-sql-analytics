@@ -31,10 +31,23 @@ bike-retailer-sales-analytics/
 ├── docs/
 ├── README.md
 └── .gitignore
+
 ```
 
----
+# Technologies Used
 
+- SQL
+- Data Warehousing
+- Star Schema Modeling
+- Business Intelligence Concepts
+
+Compatible with:
+
+- PostgreSQL
+- MySQL
+- SQL Server
+  
+---
 
 # How to Use
 
