@@ -1,0 +1,35 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables
+.env
+
+# SQL Server files
+*.mdf
+*.ldf
+
+# MySQL dump files
+*.sql.gz
+
+# Python cache (if future analytics added)
+__pycache__/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
